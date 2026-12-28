@@ -1,141 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SSAIR</title>
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="SSAIR — новая коллекция одежды. Посмотрите ключевые модели и детали коллекции.">
+    <title>SSAIR — новая коллекция</title>
+    <link rel="preload" href="fonts/druktextwidecyr-medium.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <section class="hero-page">
-        <video autoplay muted loop id="myVideo">
+    <section class="hero-page" aria-labelledby="hero-title">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="image/first-twist.png" aria-label="Видео коллекции SSAIR">
             <source src="video/Untitled.mp4" type="video/mp4">
+            Ваш браузер не поддерживает воспроизведение видео.
         </video>
-        <div class="video-overlay"></div>
-        <header>
-            <nav>
-                <div class="page-description">ssair</div>
+        <div class="video-overlay" aria-hidden="true"></div>
+        <header class="site-header">
+            <a class="brand" href="#top" aria-label="SSAIR — на главную">
+                <span>ssair</span>
                 <img src="image/logo-icon.svg" alt="">
-                <div class="page-description">web</div>
-            </nav>
+                <span>web</span>
+            </a>
         </header>
-        <div class="content">СМОТРЕТЬ НОВУЮ КОЛЛЕКЦИЮ</div>
+        <div class="hero-content" id="top">
+            <h1 id="hero-title">Одежда SSAIR</h1>
+            <a class="hero-link" href="#new-collection">Смотреть новую коллекцию</a>
+        </div>
     </section>
+
     <main>
-        <section class="categories-section">
+        <section class="categories-section" id="categories" aria-labelledby="categories-title">
             <div class="categories-grid">
-                <img src="image/first-twist.png" alt="first-twist">
+                <div class="category-placeholder" data-category-photo="left" role="img" aria-label="Фото категории: Куртки">Фото категории<br><strong>Куртки</strong></div>
                 <div class="slider-categories">
-                    <div class="header-categories">категории</div>
-                <ul>
-                    <li><a href="#">ДЖИНСЫ</a></li>
-                    <li class="focus-content">
-                        <img src="image/left-arrow.svg" alt="">
-                        <a href="#">КУРТКИ</a>
-                        <img src="image/right-arrow.svg" alt="">
-                    </li>
-                    <li><a href="#">ТОЛСТОВКИ</a></li>
-                    <li><a href="#">футболки</a></li>
-                    <li><a href="#">аксессуары</a></li>
-                </ul>
+                    <h2 class="section-kicker" id="categories-title">Категории</h2>
+                    <ul class="category-list">
+                        <li class="category-option" data-category="Джинсы"><img src="image/left-arrow.svg" alt="" aria-hidden="true"><button type="button" aria-pressed="false">Джинсы</button><img src="image/right-arrow.svg" alt="" aria-hidden="true"></li>
+                        <li class="category-option is-selected" data-category="Куртки"><img src="image/left-arrow.svg" alt="" aria-hidden="true"><button type="button" aria-pressed="true">Куртки</button><img src="image/right-arrow.svg" alt="" aria-hidden="true"></li>
+                        <li class="category-option" data-category="Толстовки"><img src="image/left-arrow.svg" alt="" aria-hidden="true"><button type="button" aria-pressed="false">Толстовки</button><img src="image/right-arrow.svg" alt="" aria-hidden="true"></li>
+                        <li class="category-option" data-category="Футболки"><img src="image/left-arrow.svg" alt="" aria-hidden="true"><button type="button" aria-pressed="false">Футболки</button><img src="image/right-arrow.svg" alt="" aria-hidden="true"></li>
+                        <li class="category-option" data-category="Аксессуары"><img src="image/left-arrow.svg" alt="" aria-hidden="true"><button type="button" aria-pressed="false">Аксессуары</button><img src="image/right-arrow.svg" alt="" aria-hidden="true"></li>
+                    </ul>
                 </div>
-                <img src="image/second-twist.png" alt="">
+                <div class="category-placeholder" data-category-photo="right" role="img" aria-label="Фото категории: Куртки">Фото категории<br><strong>Куртки</strong></div>
             </div>
         </section>
-        <section class="featured-products">
+
+        <section class="featured-products" id="catalog" aria-labelledby="catalog-title">
             <div class="description-content">
-                <div class="section-header">КЛЮЧЕВЫЕ товары</div>
-                <div class="section-subtext">ПОПУЛЯРНЫЕ</div>
+                <p class="section-header">Ключевые товары</p>
+                <h2 class="section-subtext" id="catalog-title">Популярное</h2>
             </div>
-            <div class="slider-products">
-                <div class="second-slider">
-                    <div class="card-product">
-                        <img src="image/product-1.png" alt="product-3">
-                        <div class="description-card">
-                            <div class="title-product">ESTRADA JEANS</div>
-                            <div class="price-product">9 900 ₽</div>
-                        </div>
-                    </div>
-                    <div class="small-card-product">
-                    <img src="image/product-2.png" alt="product-3">
-                    <div class="description-card">
-                        <div class="title-product">USHANKA BLACK</div>
-                        <div class="price-product">2 790 ₽</div>
-                    </div>
-                    </div>
-                </div>
-                <div class="card-product">
-                    <img src="image/product-3.png" alt="">
-                    <div class="description-card">
-                        <div class="title-product">ESTRADA ZIP HOODIE</div>
-                        <div class="price-product">6 990 ₽</div>
-                    </div>
-                </div>
-            </div>
-            <div class="slider-products">
-                <div class="card-product">
-                    <img src="image/product-4.png" alt="">
-                    <div class="description-card">
-                        <div class="title-product">ESTRADA ZIP HOODIE</div>
-                        <div class="price-product">6 990 ₽</div>
-                    </div>
-                </div>
-                <div class="second-slider">
-                    <div class="small-card-product">
-                        <img src="image/product-5.png" alt="product-3">
-                        <div class="description-card">
-                            <div class="title-product">USHANKA BLACK</div>
-                            <div class="price-product">2 790 ₽</div>
-                        </div>
-                    </div>
-                    <div class="card-product">
-                        <img src="image/product-6.png" alt="product-3">
-                        <div class="description-card">
-                            <div class="title-product">ESTRADA JEANS</div>
-                            <div class="price-product">9 900 ₽</div>
-                        </div>
-                    </div>
-                </div>
+            <div class="product-grid">
+                <article class="card-product">
+                    <img src="image/product-1.png" alt="Модель в одежде SSAIR" loading="lazy">
+                    <div class="description-card"><h3 class="title-product">Estrada Jeans</h3><p class="price-product">9 900 ₽</p></div>
+                </article>
+                <article class="card-product">
+                    <img src="image/product-2.png" alt="Аксессуар из коллекции SSAIR" loading="lazy">
+                    <div class="description-card"><h3 class="title-product">Ushanka Black</h3><p class="price-product">2 790 ₽</p></div>
+                </article>
+                <article class="card-product">
+                    <img src="image/product-3.png" alt="Образ с толстовкой SSAIR" loading="lazy">
+                    <div class="description-card"><h3 class="title-product">Estrada Zip Hoodie</h3><p class="price-product">6 990 ₽</p></div>
+                </article>
+                <article class="card-product">
+                    <img src="image/product-4.png" alt="Образ из коллекции SSAIR" loading="lazy">
+                    <div class="description-card"><h3 class="title-product">Новая модель</h3><p class="price-product">Скоро</p></div>
+                </article>
+                <article class="card-product">
+                    <img src="image/product-5.png" alt="Аксессуар из коллекции SSAIR" loading="lazy">
+                    <div class="description-card"><h3 class="title-product">Новый аксессуар</h3><p class="price-product">Скоро</p></div>
+                </article>
+                <article class="card-product">
+                    <img src="image/product-6.png" alt="Образ из коллекции SSAIR" loading="lazy">
+                    <div class="description-card"><h3 class="title-product">Новая модель</h3><p class="price-product">Скоро</p></div>
+                </article>
             </div>
         </section>
-        <section class="new-product-page">
+
+        <section class="new-product-page" id="new-collection" aria-labelledby="new-collection-title">
             <div class="description-content">
-                <div class="section-header">НОВАЯ КОЛЛЕКЦИЯ</div>
-                <div class="section-subtext">DOUBLE HYPOCRITE BOMBER</div>
+                <p class="section-header">Новая коллекция</p>
+                <h2 class="section-subtext" id="new-collection-title">Double Hypocrite Bomber</h2>
             </div>
             <div class="product-gallery">
-                <img src="image/new-product-photo.png" alt="">
+                <img src="image/new-product-photo.png" alt="Новая модель Double Hypocrite Bomber" loading="lazy">
                 <div class="about-content">
-                    <div class="about-new-product">УЗНАТЬ БОЛЬШЕ</div>
-                    <img src="image/second-new-photo.png" alt="">
+                    <a class="about-new-product" href="#catalog">Смотреть товары</a>
+                    <img src="image/second-new-photo.png" alt="Деталь новой коллекции SSAIR" loading="lazy">
                 </div>
-                <div class="description-new-product">В комплекте идет вакуумная упаковка, фирменный скотч, цепочка от бренда и наклейки</div>
+                <p class="description-new-product">В комплекте: вакуумная упаковка, фирменный скотч, цепочка от бренда и наклейки.</p>
             </div>
         </section>
     </main>
-    <footer>
-        <div class="test">
-            <div class="footer-logo">
-                <div class="footer-description">ssair</div>
-                <img src="image/logo-footer.svg" alt="">
-                <div class="footer-description">web</div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <a class="footer-logo" href="#top" aria-label="SSAIR — наверх">
+                <span>ssair</span><img src="image/logo-icon.svg" alt=""><span>web</span>
+            </a>
+            <div class="footer-content">
+                <h2 class="footer-info">Навигация</h2>
+                <a href="#categories">Категории</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#new-collection">Новая коллекция</a>
             </div>
             <div class="footer-content">
-                <div class="footer-info">важная ИНФОРМАЦИЯ</div>
-                <a href="">КАК ЗАКАЗАТЬ?</a>
-            </div>
-            <div class="footer-content">
-                <div class="footer-info">СОЦИАЛЬНЫЕ СЕТИ</div>
-                <div class="contact">
-                    <a href="#">ВКОНТАКТЕ</a>
-                    <a href="#">TELEGRAM</a>
-                </div>
+                <h2 class="footer-info">SSAIR</h2>
+                <p class="footer-note">Демонстрационная страница коллекции.</p>
+                <a href="#top">Наверх ↑</a>
             </div>
         </div>
     </footer>
+    <script>
+        const categoryOptions = document.querySelectorAll(".category-option");
+        const categoryPhotos = document.querySelectorAll("[data-category-photo]");
+        let selectedCategory = document.querySelector(".category-option.is-selected");
+        let categorySwapTimer;
+
+        function showCategory(option) {
+            const categoryName = option.dataset.category;
+            categoryOptions.forEach((item) => item.classList.toggle("is-current", item === option));
+            window.clearTimeout(categorySwapTimer);
+            categoryPhotos.forEach((photo) => photo.classList.add("is-changing"));
+            categorySwapTimer = window.setTimeout(() => {
+            categoryPhotos.forEach((photo) => {
+                photo.setAttribute("aria-label", `Фото категории: ${categoryName}`);
+                photo.innerHTML = `Фото категории<br><strong>${categoryName}</strong>`;
+                photo.classList.remove("is-changing");
+            });
+            }, 140);
+        }
+
+        categoryOptions.forEach((option) => {
+            option.addEventListener("mouseenter", () => showCategory(option));
+            option.addEventListener("focusin", () => showCategory(option));
+            option.addEventListener("click", () => {
+                selectedCategory = option;
+                categoryOptions.forEach((item) => {
+                    item.classList.toggle("is-selected", item === selectedCategory);
+                    item.querySelector("button").setAttribute("aria-pressed", String(item === selectedCategory));
+                });
+                showCategory(option);
+            });
+        });
+
+        document.querySelector(".category-list").addEventListener("mouseleave", () => showCategory(selectedCategory));
+        document.querySelector(".category-list").addEventListener("focusout", (event) => {
+            if (!event.currentTarget.contains(event.relatedTarget)) showCategory(selectedCategory);
+        });
+        showCategory(selectedCategory);
+    </script>
 </body>
 </html>
-
